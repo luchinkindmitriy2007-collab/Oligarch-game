@@ -1,0 +1,26 @@
+{
+  "trials": 1000,
+  "win": 476,
+  "loss": 524,
+  "successPercent": 47.6,
+  "byEvent": [
+    {
+      "win": 125,
+      "loss": 125
+    },
+    {
+      "win": 122,
+      "loss": 128
+    },
+    {
+      "win": 116,
+      "loss": 134
+    },
+    {
+      "win": 113,
+      "loss": 137
+    }
+  ],
+  "withinBroadDiagnosticBand": true,
+  "note": "Single Math.random run through resolveEvent. Distribution is diagnostic, not proof of statistical independence. No retry or balancing."
+}

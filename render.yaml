@@ -1,0 +1,14 @@
+# Optional Render Blueprint. Manual setup is described in DEPLOY.md.
+services:
+  - type: web
+    name: dorm-to-oligarch
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_ENV
+        value: production
